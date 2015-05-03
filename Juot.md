@@ -8,7 +8,7 @@ Juot对外通信可以分为与设备通信、客户端通信和云端通信三�
 ### 与设备通信
 与设备的通信协议可以分为两类，一类是数目众多的各个设备平台厂商定义的通信协议，另一个就是JuBo自定义的通信协议。
 
-* 目前物联网处于群雄混战的局面，还没有形成一个统一的通信协议标准，几乎每个设备厂商都有自己的物联网协议。JuBo目前还只支持[Alljoyn](https://allseenalliance.org/)协议，如果需要支持其他物联网协议，那么需要添加对应协议的[连接器](https://github.com/jubolin/juot/wiki/iot-connector)。
+* 目前物联网处于群雄混战的局面，还没有形成一个统一的通信协议标准，几乎每个设备厂商都有自己的物联网协议。JuBo目前还只支持[Alljoyn](https://allseenalliance.org/)协议，如果需要支持其他物联网协议，那么需要添加对应协议的[连接器](https://github.com/jubolin/juot/wiki/connector)。
 
 * JuBo自定义的物联网协议使用[DDP](https://www.meteor.com/ddp#!)协议，DDP(Distributed Data Protocol)是一个客户端和服务端之间的协议，支持两种操作:
 	- 客户端向服务端发起远程过程调用 
