@@ -11,8 +11,8 @@ JuBo基于Meteor开发，具有很好的移植性和扩展性，你可以在笔�
 ## The Architecture
 
 [Juot](https://github.com/jubolin/juot/wiki/juot)是JuBo的中枢，负责联结家里所有的[设备(Device)](https://github.com/jubolin/juot/wiki/device),组成一张可以进化的家庭网络。
-在这个家庭网络内Device负责提供服务(Service)，即使失去与Juot的联系，也可以正常提供服务。
-在这个网络里，每个设备可以提供一种或多种服务，每种服务具有一个或多个[属性(Property)](https://github.com/jubolin/juot/wiki/property)。
+在这个家庭网络内，设备负责提供服务(Service)，Juot使网络更智能，因此即使设备失去与Juot的联系，也可以正常提供服务。
+每个设备可以提供一种或多种服务，每种服务具有一个或多个[属性(Property)](https://github.com/jubolin/juot/wiki/property)。
 
 ## Installation and Getting Started
 
