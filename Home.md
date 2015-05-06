@@ -9,7 +9,7 @@ JuBo基于Meteor开发，具有很好的移植性和扩展性，你可以在笔�
 >Meteor是一个基于JavaScript的全栈式手机和WEB应用开发平台。
 
 ## The Architecture
-
+![](images/jubo.jpg)
 [Juot](https://github.com/jubolin/juot/wiki/juot)是JuBo的中枢，负责连接所有的家庭设备,组成一张进化的家庭网络。
 
 ## Installation and Getting Started
