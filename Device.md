@@ -9,7 +9,7 @@ device: {
 	"status": "on",               // the device is serving(on) or not(off) 
 	"startTime": "doom",      	  // if device is off the value if doom else start time
 	"icon": "lighting-bulb.svg",
-	"controller": "jubo@bulbControl", // the device's exclusive control template  
+	"controller": "jubo@bulbControl",
 }
 ```
 
