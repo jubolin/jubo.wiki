@@ -7,12 +7,12 @@ device: {
 	"devid": "xxxx-xxx-xxxx",     // generate by gateway
 	"connector": "ddp",           // ddp、alljoyn etc
 	"status": "on",               // the device is serving(on) or not(off) 
-	"startTime": "doom",      	  // if device is off the value if doom else start time
+	"startTime": "doom",     
 	"icon": "lighting-bulb.svg",
 	"controller": "jubo@bulbControl",
 }
 ```
-
+## 字段描述
 * about 设备描述信息
 * type  设备类型
 * devid 设备ID，在设备接入时由Juot动态生成
