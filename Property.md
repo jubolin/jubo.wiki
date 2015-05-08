@@ -12,6 +12,7 @@ property: {
 }
 
 ```
+## 字段描述
 * devid(device id) 属性所属的设备ID
 * pid(property id) 属性唯一的ID，用于记录属性间的关系
 * service 属性所属的服务，一个服务可以有多个属性
