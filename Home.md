@@ -11,7 +11,7 @@ JuBo基于Meteor开发，具有很好的移植性和扩展性，你可以在笔�
 ## The Architecture
 [[images/jubo.jpg]]
 
-[JuBo](https://github.com/jubolin/jubo/wiki/juot)负责联结家里所有的[设备(Device)](https://github.com/jubolin/jubo/wiki/device),组成一张可以进化的家庭网络。
+[JuBo](https://github.com/jubolin/jubo/wiki/jubo)负责联结家里所有的[设备(Device)](https://github.com/jubolin/jubo/wiki/device),组成一张可以进化的家庭网络。
 在这个家庭网络内，设备负责提供服务(Service)，JuBo使网络更智能，即使设备失去与JuBo的联系，也可以正常提供服务。
 每个设备可以提供一种或多种服务，每种服务具有一个或多个[属性(Property)](https://github.com/jubolin/jubo/wiki/property)。
 
